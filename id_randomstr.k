@@ -1,6 +1,6 @@
 namespace id_randomstr;
 import std;
-import .internal.core;
+import .internal.id_randomstr_core;
 
 struct GenMeta {
     length: i64 = 0,
@@ -22,12 +22,12 @@ fn generate_text(alphabet: const u8[:], length: i64, seed: u64, out: u8[>..]&) -
     var st = seed;
     let alen = alphabet.len as u64;
     for i in length {
-        let idx = (core::next_u64(st) % alen) as i64;
+        let idx = (id_randomstr_core::next_u64(st) % alen) as i64;
         out.push(alphabet[idx]);
     }
     return 0;
 }
 
 fn valid_output(s: const u8[:], alphabet: const u8[:]) -> bool {
-    return core::all_in_alphabet(s, alphabet);
+    return id_randomstr_core::all_in_alphabet(s, alphabet);
 }

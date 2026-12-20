@@ -1,4 +1,4 @@
-namespace core;
+namespace id_randomstr_core;
 import std;
 
 fn next_u64(state: u64&) -> u64 {
