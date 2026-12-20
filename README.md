@@ -1,6 +1,6 @@
 # k-id-randomstr
 
-K0200 · 受限字符随机串 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0200 · 受限字符随机串 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 受限字符集随机串生成器，校验非空字符集与目标长度(1..128)，基于 SplitMix64 生成全部字符严格属于指定字符集的可复现随机串。
 
@@ -11,7 +11,7 @@ K0200 · 受限字符随机串 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import id_randomstr;`：
 
 ```sh
-k add kense-labs/k-id-randomstr --version "^0.1.0"
+k add kense-labs/k-id-randomstr --version "^0.1.1"
 k lock
 k audit
 ```
