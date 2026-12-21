@@ -3,8 +3,14 @@
 建议导入名为 `id_randomstr`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-generate_text(input, options) -> Result
-randomstr_diagnostic(error) -> Diagnostic
+generate_text(alphabet: const u8[:], length: i64, seed: u64, out: u8[>..]&) -> i64
+generate_into(alphabet: const u8[:], length: i64, seed: u64, out: u8[128]&) -> i64
+generate_hex(length: i64, seed: u64, out: u8[>..]&) -> i64
+generate_digits(length: i64, seed: u64, out: u8[>..]&) -> i64
+generate_alnum(length: i64, seed: u64, out: u8[>..]&) -> i64
+valid_output(s: const u8[:], alphabet: const u8[:]) -> bool
+has_unique_chars(alphabet: const u8[:]) -> bool
+randomstr_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |

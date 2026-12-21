@@ -20,5 +20,16 @@ fn main() {
     // 03: single-char alphabet produces constant repeated char
     var ones: u8[>..] = [];
     assert(id_randomstr::generate_text("K", 5, 99, ones) == 0 && ones[..] == "KKKKK");
+
+    // 04: presets, generate_into, has_unique_chars
+    var hx: u8[>..] = [];
+    assert(id_randomstr::generate_hex(8, 42, hx) == 0 && hx.len == 8 && id_randomstr::valid_output(hx[..], "0123456789abcdef"));
+    var dg: u8[>..] = [];
+    assert(id_randomstr::generate_digits(6, 42, dg) == 0 && dg.len == 6 && id_randomstr::valid_output(dg[..], "0123456789"));
+    var an: u8[>..] = [];
+    assert(id_randomstr::generate_alnum(10, 42, an) == 0 && an.len == 10);
+    var fixed: u8[128] = [0; 128];
+    assert(id_randomstr::generate_into(alpha, 16, 2026, fixed) == 0 && fixed[0..16] == s1[..]);
+    assert(id_randomstr::has_unique_chars("abcdef") && !id_randomstr::has_unique_chars("abca"));
     print("E2E OK");
 }

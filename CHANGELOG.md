@@ -2,6 +2,11 @@
 
 All notable changes to `k-id-randomstr` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `generate_into`, `generate_hex`, `generate_digits`, `generate_alnum`, and `has_unique_chars` to `id_randomstr`.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification
