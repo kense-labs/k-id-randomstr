@@ -2,7 +2,14 @@
   "scope": "受限字符集随机串生成器，校验非空字符集与目标长度(1..128)，基于 SplitMix64 生成全部字符严格属于指定字符集的可复现随机串。",
   "domain": "空/非空字符集与目标长度 {-1,0,1,4,16,129} 组合，核对边界拒绝、长度精确与逐字符集内归属。",
   "mutant": [
-    "if length < 1 || length > 128",
-    "if length < 0 || length > 128"
-  ]
+    "    }\n    if length < 1 || length > 128 {",
+    "    }\n    if length < 0 || length > 128 {"
+  ],
+  "verifiedBounds": {
+    "full": 13,
+    "prefix": 12,
+    "previousFull": 12,
+    "previousSource": "866cc84d8c4510038880707c81322de41fce4266",
+    "preservedRowsSha256": "557977fbdf4130c1f04d5d32e5181c20793db7c1a293624f8af253c3964b8df2"
+  }
 }
